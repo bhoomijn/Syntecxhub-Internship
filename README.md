@@ -43,4 +43,5 @@ Syntecxhub-Internship/
 ```
 
 ## Summary
+
 These projects helped strengthen my Python foundation and improved my confidence in building simple, useful applications with structured logic and practical design.
